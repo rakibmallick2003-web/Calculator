@@ -1,0 +1,39 @@
+# 1. Operator Precedence & Associativity
+2 + 3 * 4
+(2 + 3) * 4
+2 ^ 3 ^ 2
+-2 ^ 2
+
+# 2. Scientific Functions & Constants
+sqrt(144)
+5!
+sin(pi / 2)
+log(1000)
+ln(e)
+ 
+# 3. Angle Mode Switching (Degree/Radian)
+deg
+sin(90)
+cos(60)
+tan(45)
+rad
+
+# 4. Symbol Table & Variables
+x = 10
+y = x ^ 2 + 5
+y / x
+vars
+
+# 5. Advanced Functions
+hypot(3, 4)
+pow(2, 10)
+max(15, 20)
+
+# 6. Error Handling & Recovery (Most Important!)
+1 / 0
+sqrt(-4)
+2 +
+3 * 3
+
+# End of demo
+quit
