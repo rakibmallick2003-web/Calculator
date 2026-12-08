@@ -1,12 +1,4 @@
 
-/* =====================================================================
- * calc.y : YACC (Bison) specification of a SCIENTIFIC CALCULATOR
- *
- * Pipeline:  input -> flex (tokens) -> bison (grammar) -> C actions
- * This file does: syntax analysis, semantic checks, evaluation,
- *                 symbol table, error handling.
- * Build: bison -d calc.y   (generates calc.tab.c + calc.tab.h)
- * ===================================================================== */
 %{
 #include <stdio.h>
 #include <stdlib.h>
